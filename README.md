@@ -1,4 +1,4 @@
-# Tendeta
+# tendeta
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,17 +64,13 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Tendeta provides a no‑code platform that lets creators, local sellers and small businesses launch their own online storefronts in minutes. Users can list products, customize branding, accept orders via WhatsApp, Instagram or a custom domain, and manage inventory without any transaction fees on the free plan. Paid plans add a custom domain, Stripe integration and higher product limits. The service is hosted at tendeta.io and targets makers and micro‑entrepreneurs looking for a simple, mobile‑first e‑commerce solution.
+tendeta provides a platform for creating online stores quickly and easily. Users can customize their storefronts, add products, and manage orders entirely from a mobile device without needing a laptop. The service supports multiple languages, offers various tools such as link‑in‑bio store grid generator, product catalog PDF generator, and integrations with Google Sheets and Airtable. It aims to simplify e‑commerce for small businesses and creators, offering a free starter plan and transparent pricing.
 
-**Areas:** e-commerce · no-code · storefront · micro-entrepreneur · SaaS
+**Areas:** e-commerce · storefront · low-code · multi-language · mobile
 
-## Tendeta on APIs.io
+## tendeta on APIs.io
 
-Everything profiled for Tendeta is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/tendeta-io/](https://apis.io/providers/tendeta-io/)** — or go straight to one of the APIs or properties below.
-
-### APIs (1)
-
-- [Tendeta API](https://apis.io/apis/tendeta-io/tendeta-api/) — Tendeta provides a no‑code e‑commerce platform with a developer portal at dev.tendeta.io, but no machine‑readable API contract was found.
+Everything profiled for tendeta is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/tendeta-io/](https://apis.io/providers/tendeta-io/)** — or go straight to one of the APIs or properties below.
 
 ### Published properties
 
@@ -84,13 +80,13 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Tendeta Domain Security](https://apis.io/security/tendeta-io/tendeta-io-domain-security/)
+- [tendeta Domain Security](https://apis.io/security/tendeta-io/tendeta-io-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Tendeta Plans Pricing](https://apis.io/plans/tendeta-io/tendeta-io-plans-pricing/)
+- [tendeta Plans Pricing](https://apis.io/plans/tendeta-io/tendeta-io-plans-pricing/)
 
 ## Where to find this API
 
@@ -108,18 +104,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 22.3** — emerging · rubric 0.29.0 · scored 2026-11-26
+**Kin Score 20.7** — emerging · rubric 0.28.0 · scored 2026-11-27
 
 | Facet | Score |
 |---|---|
-| Discoverability | 64.3 |
+| Discoverability | 48.3 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 19.0 |
 | Developer ergonomics | 16.7 |
 | Access clarity | 51.5 |
 
-**Agent readiness 21.4** — agent-aware
+**Agent readiness 21.8** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -145,9 +141,6 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
 | MCP Tool Quality | na |
-| Onboarding Descriptor | — |
-| Dns Aid Index | na |
-| Markdown Negotiation | na |
 
 **Regulatory alignment 13.7** — Horizontal (data, software, accessibility, platform)
 
@@ -157,7 +150,7 @@ The rubric is published at [github.com/api-evangelist/kin-score](https://github.
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Tendeta: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for tendeta: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
